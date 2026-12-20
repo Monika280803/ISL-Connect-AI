@@ -1,0 +1,25 @@
+# ISL Connect AI - Python dependencies (tested with Python 3.11)
+# Install from the project root:  .venv\Scripts\python.exe -m pip install -r backend\requirements.txt
+numpy==1.26.4
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+tensorflow==2.18.1 ; platform_system == "Windows"
+tensorflow-cpu==2.18.1 ; platform_system != "Windows"
+keras==3.8.0
+protobuf==4.25.9
+fastapi==0.115.6
+uvicorn==0.34.0
+websockets==13.1
+pydantic==2.10.4
+python-multipart==0.0.20
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+seaborn==0.13.2
+requests==2.32.3
+tqdm==4.67.1
+imageio-ffmpeg==0.5.1
+pytest==8.3.4
+httpx==0.28.1
+# optional offline speech fallback (Windows SAPI5). Safe to skip.
+pyttsx3==2.98

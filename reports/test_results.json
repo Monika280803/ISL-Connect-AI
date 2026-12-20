@@ -1,0 +1,11 @@
+{
+  "created": "2026-12-17T09:26:24",
+  "total": 68,
+  "passed": 68,
+  "failed": 0,
+  "skipped": 0,
+  "failed_tests": [],
+  "suite": "Python (pytest)",
+  "platform": "linux",
+  "note": "Automated tests; camera and speaker hardware must be verified manually (see README checklist)."
+}

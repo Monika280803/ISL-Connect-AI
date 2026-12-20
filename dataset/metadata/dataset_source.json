@@ -1,0 +1,8 @@
+{
+  "name": "INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition",
+  "publisher": "AI4Bharat",
+  "zenodo_record": "https://zenodo.org/records/4010759",
+  "code_and_splits": "https://github.com/AI4Bharat/INCLUDE",
+  "citation": "Sridhar, A., Ganesan, R. G., Kumar, P., & Khapra, M. (2020). INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition. Proceedings of the 28th ACM International Conference on Multimedia (MM '20). https://doi.org/10.1145/3394171.3413528",
+  "license_note": "Check the license shown on the Zenodo record before redistributing videos. download_dataset.py saves the record metadata (including its license field) to dataset/metadata/zenodo_record_4010759.json. Videos are used here for non-commercial academic work only and are not redistributed."
+}

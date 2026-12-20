@@ -1,0 +1,166 @@
+{
+  "created": "2026-12-17T15:37:17",
+  "dataset": "INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition",
+  "dataset_short": "INCLUDE (AI4Bharat)",
+  "citation": "Sridhar, A., Ganesan, R. G., Kumar, P., & Khapra, M. (2020). INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition. Proceedings of the 28th ACM International Conference on Multimedia (MM '20). https://doi.org/10.1145/3394171.3413528",
+  "license": "see Zenodo record 4010759",
+  "classes": [
+    "Hello",
+    "Happy",
+    "Loud",
+    "Good Morning",
+    "Thank You"
+  ],
+  "official_videos_for_classes": 105,
+  "total_videos": 58,
+  "missing_videos": [
+    "Greetings/48. Hello/MVI_0030.MOV",
+    "Greetings/48. Hello/MVI_0031.MOV",
+    "Greetings/48. Hello/MVI_0032.MOV",
+    "Greetings/48. Hello/MVI_0038.MOV",
+    "Greetings/48. Hello/MVI_0090.MOV",
+    "Greetings/48. Hello/MVI_0091.MOV",
+    "Greetings/48. Hello/MVI_9917.MOV",
+    "Greetings/48. Hello/MVI_9957.MOV",
+    "Greetings/48. Hello/MVI_9982.MOV",
+    "Greetings/48. Hello/MVI_9983.MOV",
+    "Adjectives/3. happy/MVI_5185.MOV",
+    "Adjectives/3. happy/MVI_5263.MOV",
+    "Adjectives/3. happy/MVI_9295.MOV",
+    "Adjectives/3. happy/MVI_9296.MOV",
+    "Adjectives/3. happy/MVI_9374.MOV",
+    "Adjectives/3. happy/MVI_9454.MOV",
+    "Adjectives/3. happy/MVI_9375.MOV",
+    "Adjectives/3. happy/MVI_5264.MOV",
+    "Adjectives/3. happy/MVI_9542.MOV",
+    "Adjectives/1. loud/MVI_5177.MOV",
+    "Adjectives/1. loud/MVI_5258.MOV",
+    "Adjectives/1. loud/MVI_5259.MOV",
+    "Adjectives/1. loud/MVI_5335.MOV",
+    "Adjectives/1. loud/MVI_5337.MOV",
+    "Adjectives/1. loud/MVI_9290.MOV",
+    "Adjectives/1. loud/MVI_5257.MOV",
+    "Adjectives/1. loud/MVI_9289.MOV",
+    "Adjectives/1. loud/MVI_9448.MOV",
+    "Greetings/51. Good Morning/MVI_0042.MOV",
+    "Greetings/51. Good Morning/MVI_0048.MOV",
+    "Greetings/51. Good Morning/MVI_0100.MOV",
+    "Greetings/51. Good Morning/MVI_9933.MOV",
+    "Greetings/51. Good Morning/MVI_9969.MOV",
+    "Greetings/51. Good Morning/MVI_9970.MOV",
+    "Greetings/51. Good Morning/MVI_9991.MOV",
+    "Greetings/51. Good Morning/MVI_9935.MOV",
+    "Greetings/51. Good Morning/MVI_9992.MOV",
+    "Greetings/55. Thank you/MVI_0008.MOV",
+    "Greetings/55. Thank you/MVI_0060_.MOV",
+    "Greetings/55. Thank you/MVI_0063.MOV",
+    "Greetings/55. Thank you/MVI_0113.MOV",
+    "Greetings/55. Thank you/MVI_9951.MOV",
+    "Greetings/55. Thank you/MVI_9984.MOV",
+    "Greetings/55. Thank you/MVI_9985.MOV",
+    "Greetings/55. Thank you/MVI_9987.MOV",
+    "Greetings/55. Thank you/MVI_0060.MOV",
+    "Greetings/55. Thank you/MVI_0111.MOV"
+  ],
+  "unreadable_videos": [],
+  "exact_duplicates": [],
+  "near_duplicate_pairs": [
+    [
+      "Greetings/48. Hello/MVI_9915.MOV",
+      "Greetings/48. Hello/MVI_9916.MOV",
+      1.33
+    ],
+    [
+      "Greetings/48. Hello/MVI_9915.MOV",
+      "Greetings/48. Hello/MVI_9914.MOV",
+      1.0
+    ],
+    [
+      "Greetings/48. Hello/MVI_9954.MOV",
+      "Greetings/51. Good Morning/MVI_9968.MOV",
+      1.0
+    ],
+    [
+      "Greetings/48. Hello/MVI_9956.MOV",
+      "Greetings/51. Good Morning/MVI_9971.MOV",
+      0.33
+    ],
+    [
+      "Adjectives/3. happy/MVI_9541.MOV",
+      "Adjectives/1. loud/MVI_9534.MOV",
+      1.67
+    ],
+    [
+      "Adjectives/1. loud/MVI_5178.MOV",
+      "Adjectives/1. loud/MVI_5179.MOV",
+      2.0
+    ],
+    [
+      "Adjectives/1. loud/MVI_9368.MOV",
+      "Adjectives/1. loud/MVI_9370.MOV",
+      0.67
+    ],
+    [
+      "Adjectives/1. loud/MVI_9368.MOV",
+      "Adjectives/1. loud/MVI_9369.MOV",
+      0.67
+    ],
+    [
+      "Adjectives/1. loud/MVI_9370.MOV",
+      "Adjectives/1. loud/MVI_9369.MOV",
+      0.67
+    ],
+    [
+      "Greetings/55. Thank you/MVI_9950.MOV",
+      "Greetings/55. Thank you/MVI_9948.MOV",
+      0.67
+    ]
+  ],
+  "near_duplicate_leak_fixes": [],
+  "near_duplicate_check_trusted": false,
+  "split_strategy": "official_test",
+  "seed": 42,
+  "split_counts": {
+    "train": 32,
+    "validation": 15,
+    "test": 11
+  },
+  "per_class": {
+    "Hello": {
+      "train": 5,
+      "validation": 3,
+      "test": 3
+    },
+    "Happy": {
+      "train": 7,
+      "validation": 3,
+      "test": 2
+    },
+    "Loud": {
+      "train": 8,
+      "validation": 3,
+      "test": 1
+    },
+    "Good Morning": {
+      "train": 6,
+      "validation": 3,
+      "test": 3
+    },
+    "Thank You": {
+      "train": 6,
+      "validation": 3,
+      "test": 2
+    }
+  },
+  "num_signers": null,
+  "signer_note": "INCLUDE does not publish signer IDs, so signer overlap between splits cannot be ruled out; test accuracy may overestimate performance on completely new people.",
+  "duration_seconds": {
+    "min": 1.44,
+    "median": 2.26,
+    "max": 3.6
+  },
+  "resolutions": {
+    "1920x1080": 58
+  },
+  "note_on_size": "INCLUDE contains 21 videos per sign for these 5 signs; 100-200 per class is not available in this dataset. No videos were duplicated or synthesised to inflate the count."
+}

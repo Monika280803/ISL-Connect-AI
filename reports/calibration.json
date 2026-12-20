@@ -1,0 +1,135 @@
+{
+  "validation_videos": 15,
+  "grid": [
+    {
+      "confidence_threshold": 0.5,
+      "stability_count": 2,
+      "correct_first_word": 10,
+      "wrong_first_word": 5,
+      "no_word": 0,
+      "score": 0
+    },
+    {
+      "confidence_threshold": 0.5,
+      "stability_count": 3,
+      "correct_first_word": 10,
+      "wrong_first_word": 5,
+      "no_word": 0,
+      "score": 0
+    },
+    {
+      "confidence_threshold": 0.5,
+      "stability_count": 4,
+      "correct_first_word": 13,
+      "wrong_first_word": 2,
+      "no_word": 0,
+      "score": 9
+    },
+    {
+      "confidence_threshold": 0.6,
+      "stability_count": 2,
+      "correct_first_word": 10,
+      "wrong_first_word": 5,
+      "no_word": 0,
+      "score": 0
+    },
+    {
+      "confidence_threshold": 0.6,
+      "stability_count": 3,
+      "correct_first_word": 11,
+      "wrong_first_word": 3,
+      "no_word": 1,
+      "score": 5
+    },
+    {
+      "confidence_threshold": 0.6,
+      "stability_count": 4,
+      "correct_first_word": 12,
+      "wrong_first_word": 2,
+      "no_word": 1,
+      "score": 8
+    },
+    {
+      "confidence_threshold": 0.7,
+      "stability_count": 2,
+      "correct_first_word": 10,
+      "wrong_first_word": 4,
+      "no_word": 1,
+      "score": 2
+    },
+    {
+      "confidence_threshold": 0.7,
+      "stability_count": 3,
+      "correct_first_word": 11,
+      "wrong_first_word": 3,
+      "no_word": 1,
+      "score": 5
+    },
+    {
+      "confidence_threshold": 0.7,
+      "stability_count": 4,
+      "correct_first_word": 11,
+      "wrong_first_word": 2,
+      "no_word": 2,
+      "score": 7
+    },
+    {
+      "confidence_threshold": 0.8,
+      "stability_count": 2,
+      "correct_first_word": 11,
+      "wrong_first_word": 3,
+      "no_word": 1,
+      "score": 5
+    },
+    {
+      "confidence_threshold": 0.8,
+      "stability_count": 3,
+      "correct_first_word": 12,
+      "wrong_first_word": 1,
+      "no_word": 2,
+      "score": 10
+    },
+    {
+      "confidence_threshold": 0.8,
+      "stability_count": 4,
+      "correct_first_word": 11,
+      "wrong_first_word": 1,
+      "no_word": 3,
+      "score": 9
+    },
+    {
+      "confidence_threshold": 0.9,
+      "stability_count": 2,
+      "correct_first_word": 10,
+      "wrong_first_word": 2,
+      "no_word": 3,
+      "score": 6
+    },
+    {
+      "confidence_threshold": 0.9,
+      "stability_count": 3,
+      "correct_first_word": 9,
+      "wrong_first_word": 0,
+      "no_word": 6,
+      "score": 9
+    },
+    {
+      "confidence_threshold": 0.9,
+      "stability_count": 4,
+      "correct_first_word": 8,
+      "wrong_first_word": 0,
+      "no_word": 7,
+      "score": 8
+    }
+  ],
+  "selected": {
+    "confidence_threshold": 0.8,
+    "stability_count": 3,
+    "correct_first_word": 12,
+    "wrong_first_word": 1,
+    "no_word": 2,
+    "score": 10
+  },
+  "simulation": "each validation clip streamed at processing_fps with 1 s of its first/last frame repeated before/after, through ml.recognizer.Recognizer (same code as live backend)",
+  "objective": "correct_first_word - 2 * wrong_first_word"
+}

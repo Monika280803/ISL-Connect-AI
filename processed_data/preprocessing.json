@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "sequence_length": 30,
+  "features_per_frame": 225,
+  "processing_fps": 15.0,
+  "frame_width": 640,
+  "window_seconds": 2.32,
+  "hand_slot_a": "Left",
+  "hand_slot_b": "Right",
+  "pose_visibility_threshold": 0.5,
+  "fallback_scale_fraction": 0.25,
+  "min_hand_detection_confidence": 0.5,
+  "min_hand_presence_confidence": 0.5,
+  "min_tracking_confidence": 0.5,
+  "min_pose_detection_confidence": 0.5,
+  "num_hands": 2,
+  "notes": [
+    "features = [hand slot A 63 | hand slot B 63 | pose 99]",
+    "slot A = MediaPipe 'Left' label on un-mirrored frames",
+    "coordinates are shoulder-centred and divided by shoulder width",
+    "missing landmarks are zeros"
+  ]
+}

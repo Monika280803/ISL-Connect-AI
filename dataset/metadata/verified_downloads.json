@@ -1,0 +1,292 @@
+{
+ "Greetings/48. Hello/MVI_0037.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\48. Hello\\MVI_0037.MOV",
+  "sha256": "4d7a45162aea94748f6e34f56a389ff90aa21702480a498f534dfaa63f07d61c",
+  "bytes": 11087200
+ },
+ "Greetings/48. Hello/MVI_0089.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\48. Hello\\MVI_0089.MOV",
+  "sha256": "27dcdf7c417145543126209022411f5f59c7853d4dcbdaf1ab5abdcc06891e88",
+  "bytes": 15163632
+ },
+ "Greetings/48. Hello/MVI_9915.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\48. Hello\\MVI_9915.MOV",
+  "sha256": "88c8e388790c904857d86aa192655deaa9825d16517f2ae20ae4667161c92978",
+  "bytes": 11495296
+ },
+ "Greetings/48. Hello/MVI_9916.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\48. Hello\\MVI_9916.MOV",
+  "sha256": "434250c48c90e4c98553ba21a4c7090b66bfc0c3bca470f3f554b66e4892af79",
+  "bytes": 11123560
+ },
+ "Greetings/48. Hello/MVI_9954.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\48. Hello\\MVI_9954.MOV",
+  "sha256": "a3a8ea102bf8964f3a0207a4c477c802a3f17391f3ca80aa1d9affa18c2b9ad2",
+  "bytes": 15017704
+ },
+ "Greetings/48. Hello/MVI_9955.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\48. Hello\\MVI_9955.MOV",
+  "sha256": "0a3e0cb460d8b5a1bc27d4ba95e24ee339653a8b37613e6272e4561f9dfdff6e",
+  "bytes": 18231040
+ },
+ "Greetings/48. Hello/MVI_0039.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\48. Hello\\MVI_0039.MOV",
+  "sha256": "6e2e022882d9e1eecc11b1e8a33370488b12eb7226409cc895e7a92ec8888f3f",
+  "bytes": 11769880
+ },
+ "Greetings/48. Hello/MVI_9984.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\48. Hello\\MVI_9984.MOV",
+  "sha256": "f41ac676eb1a1d85e7c7a6561fe50dc0abc1da7e2ddca3ed21612b62fc4e761f",
+  "bytes": 10178964
+ },
+ "Greetings/48. Hello/MVI_0029.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\48. Hello\\MVI_0029.MOV",
+  "sha256": "ee17e5ad43c8d2b926c609949a67b236c05b4889d91367af4886c1aa9a88cb52",
+  "bytes": 13712892
+ },
+ "Greetings/48. Hello/MVI_9914.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\48. Hello\\MVI_9914.MOV",
+  "sha256": "433ca89d583bb8f7657c8402857047afa9e4de5874de1d746b569fc036da115b",
+  "bytes": 11887660
+ },
+ "Greetings/48. Hello/MVI_9956.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\48. Hello\\MVI_9956.MOV",
+  "sha256": "3805bf30af0f2a413b5196f3063cc0d7411c2700e71e31447e8a693b95106b6c",
+  "bytes": 16523716
+ },
+ "Adjectives/3. happy/MVI_5183.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\3. happy\\MVI_5183.MOV",
+  "sha256": "5b1a2c7663547235ad27236185a4515723a5247a6ed163dfb57a0f74e2f9bd40",
+  "bytes": 16016672
+ },
+ "Adjectives/3. happy/MVI_5184.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\3. happy\\MVI_5184.MOV",
+  "sha256": "a71dd32805a39403b2b7d1149e43ca32ce2fac2b6d089044a0faf2c20573b41b",
+  "bytes": 15589656
+ },
+ "Adjectives/3. happy/MVI_5341.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\3. happy\\MVI_5341.MOV",
+  "sha256": "284abf2590356a776273048d00c4b6dddec8bdc3a65362f26123757626b39c99",
+  "bytes": 8952348
+ },
+ "Adjectives/3. happy/MVI_5343.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\3. happy\\MVI_5343.MOV",
+  "sha256": "c329e32e3ee99c846b41f5af0d5aab96ec98cba594f031d3303c087ba049cb9a",
+  "bytes": 16145312
+ },
+ "Adjectives/3. happy/MVI_9297.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\3. happy\\MVI_9297.MOV",
+  "sha256": "a40ee52293a10cc78e8b48af0648af1f2d28aee64cc5c538608d5c1b295be641",
+  "bytes": 10457168
+ },
+ "Adjectives/3. happy/MVI_9376.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\3. happy\\MVI_9376.MOV",
+  "sha256": "40350204b2e4353aa0a569df23305558faf29b248c39624b3e8209bff7823153",
+  "bytes": 7552304
+ },
+ "Adjectives/3. happy/MVI_9455.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\3. happy\\MVI_9455.MOV",
+  "sha256": "e8f5b292066272fe3effd7bf36c00280184cd7473c1f9d64bcdf5ca405b6e16d",
+  "bytes": 11264112
+ },
+ "Adjectives/3. happy/MVI_9540.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\3. happy\\MVI_9540.MOV",
+  "sha256": "4efc395598f17254af2582c276315149cfa991d342b650d34ed8001aa13fecb6",
+  "bytes": 11215996
+ },
+ "Adjectives/3. happy/MVI_9541.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\3. happy\\MVI_9541.MOV",
+  "sha256": "862c1b482ca8bc965cc6cd34869f690a42f54351c4fbd185babb11d4e6c39b89",
+  "bytes": 12612788
+ },
+ "Adjectives/3. happy/MVI_9456.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\3. happy\\MVI_9456.MOV",
+  "sha256": "f1b5b78b95bb6bab9b68f8c4a8e48e080707f7a44473dd903c07fdc1e8758d6d",
+  "bytes": 9356140
+ },
+ "Adjectives/3. happy/MVI_5265.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\3. happy\\MVI_5265.MOV",
+  "sha256": "182e92dcb687e4f3c123f1354cdd5243866bbcac24c562ccadc23e4b150f63f1",
+  "bytes": 10278352
+ },
+ "Adjectives/3. happy/MVI_5342.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\3. happy\\MVI_5342.MOV",
+  "sha256": "8f07692f13b84ee58fbe08a9989375524b323b020fb86b3b80a68a406848173e",
+  "bytes": 11678420
+ },
+ "Adjectives/1. loud/MVI_5178.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\1. loud\\MVI_5178.MOV",
+  "sha256": "73348db0ad5b7b9dd6ebef0f654189677744997e0e15a16dd2889fb7e93e1858",
+  "bytes": 14287388
+ },
+ "Adjectives/1. loud/MVI_5179.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\1. loud\\MVI_5179.MOV",
+  "sha256": "4a91de1dc8c8fe7e3fb1973b5d972998b172bd547e08355ef74db73c3ef4da05",
+  "bytes": 14980536
+ },
+ "Adjectives/1. loud/MVI_5336.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\1. loud\\MVI_5336.MOV",
+  "sha256": "50ef967ae8ad9809fedc822c2f23eaa853045f1d08496940d4fc47aa642ff115",
+  "bytes": 9062596
+ },
+ "Adjectives/1. loud/MVI_9291.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\1. loud\\MVI_9291.MOV",
+  "sha256": "a6d84a39b3fd1ca948c4195c3ada8b1245f23c687a00b069fe83c5161242ad71",
+  "bytes": 14090016
+ },
+ "Adjectives/1. loud/MVI_9368.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\1. loud\\MVI_9368.MOV",
+  "sha256": "ee06efd554a211f69f0e76150e6844cb0778491082bdbcc24d607978c5c957df",
+  "bytes": 10100644
+ },
+ "Adjectives/1. loud/MVI_9370.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\1. loud\\MVI_9370.MOV",
+  "sha256": "7672248be2226b67bf8cb6c08a9268f6b67d154560aeb4d6a4baa3146db292d0",
+  "bytes": 9887232
+ },
+ "Adjectives/1. loud/MVI_9449.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\1. loud\\MVI_9449.MOV",
+  "sha256": "6384d28b5b1e1248b2eefd4a7ceab770405e25bf3391e4b04a2a4c52e10cf429",
+  "bytes": 10128464
+ },
+ "Adjectives/1. loud/MVI_9450.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\1. loud\\MVI_9450.MOV",
+  "sha256": "b7a094da8ea2be24b9bfffc4e94154f1cb9cacc8bd0aad71663a84ba1df645e8",
+  "bytes": 10956268
+ },
+ "Adjectives/1. loud/MVI_9534.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\1. loud\\MVI_9534.MOV",
+  "sha256": "cfe2ee9aa58631f43676cc21ee8c0f89e77d909659a068040e10f17a4b67ff4a",
+  "bytes": 12496628
+ },
+ "Adjectives/1. loud/MVI_9535.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\1. loud\\MVI_9535.MOV",
+  "sha256": "786a241632bf1325cdb0286edf14dc6b1d09282aed9fd15602bfa839338be2ab",
+  "bytes": 14742260
+ },
+ "Adjectives/1. loud/MVI_9536.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\1. loud\\MVI_9536.MOV",
+  "sha256": "5c908b7752480188c549571e5072ad4aa439bf6af1aee507fceacb61c2c9486a",
+  "bytes": 12661860
+ },
+ "Adjectives/1. loud/MVI_9369.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Adjectives\\1. loud\\MVI_9369.MOV",
+  "sha256": "94dc6c4c79dfbc0792860b2f01cf91df1a03fe97d3de35fdbfa5c80bf52c13fa",
+  "bytes": 10279216
+ },
+ "Greetings/51. Good Morning/MVI_0044.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\51. Good Morning\\MVI_0044.MOV",
+  "sha256": "07bb1994607309a6f1d2b555eaf52bde94df0712bd76b2509c454aed38268793",
+  "bytes": 18754164
+ },
+ "Greetings/51. Good Morning/MVI_0045.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\51. Good Morning\\MVI_0045.MOV",
+  "sha256": "2d408fae109f75df5daff1bc5ca48a22dd8cf270d77486ad170d60563785a7fa",
+  "bytes": 19834888
+ },
+ "Greetings/51. Good Morning/MVI_0046.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\51. Good Morning\\MVI_0046.MOV",
+  "sha256": "ba795d05a3780ec6f912b9f49e54eb84e9a1781a616cf705c67dc5c8341997d7",
+  "bytes": 14090892
+ },
+ "Greetings/51. Good Morning/MVI_0047.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\51. Good Morning\\MVI_0047.MOV",
+  "sha256": "fe16322b28617ba1080f31ab40eeadb19a6487ed6e36e836a059ce6eb6af7561",
+  "bytes": 13386028
+ },
+ "Greetings/51. Good Morning/MVI_0098.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\51. Good Morning\\MVI_0098.MOV",
+  "sha256": "9c22fb2be4fb378c9b2fcfab154cdf3cc96bdba06cfcad9118249d69d34be50b",
+  "bytes": 14729828
+ },
+ "Greetings/51. Good Morning/MVI_9932.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\51. Good Morning\\MVI_9932.MOV",
+  "sha256": "39360778b21769342c1edd2209d34be69410baaf158feea76b32b6871d0346db",
+  "bytes": 12642280
+ },
+ "Greetings/51. Good Morning/MVI_9968.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\51. Good Morning\\MVI_9968.MOV",
+  "sha256": "621e8f66effb08233a81a2bcfc8271a49dca1b056adc29f08f96223c75b35d97",
+  "bytes": 14908976
+ },
+ "Greetings/51. Good Morning/MVI_9993.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\51. Good Morning\\MVI_9993.MOV",
+  "sha256": "16cec1af7e7d4f78d4d969ff68df10bd25662dc4dbc83371b1b9a4ba1b286b78",
+  "bytes": 14055496
+ },
+ "Greetings/51. Good Morning/MVI_9971.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\51. Good Morning\\MVI_9971.MOV",
+  "sha256": "7de324af4448dd28d08e7e58e8b223166674b29a47dc779bc98c2ac57b5108c2",
+  "bytes": 16063788
+ },
+ "Greetings/51. Good Morning/MVI_0043.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\51. Good Morning\\MVI_0043.MOV",
+  "sha256": "4cd718a586330c9ebbdc3d731c5734f971706bd040c1bdf263ac17d2c277a5a7",
+  "bytes": 18284864
+ },
+ "Greetings/51. Good Morning/MVI_0099.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\51. Good Morning\\MVI_0099.MOV",
+  "sha256": "9cd42c2723c21302802b3c87a71e6e050ed86fc4cb03b9db166a2ef832a401b4",
+  "bytes": 14863564
+ },
+ "Greetings/51. Good Morning/MVI_9934.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\51. Good Morning\\MVI_9934.MOV",
+  "sha256": "1ba40edc9dcc3c38635e6ae4ca52731431f4ebbce8263c702e9823d6052e2910",
+  "bytes": 12547096
+ },
+ "Greetings/55. Thank you/MVI_0006.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\55. Thank you\\MVI_0006.MOV",
+  "sha256": "48cd9741b508b757fc0993430003ac4d5adc232ffb15ac9ed2683e301181491b",
+  "bytes": 11611048
+ },
+ "Greetings/55. Thank you/MVI_0007.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\55. Thank you\\MVI_0007.MOV",
+  "sha256": "47eb5fb78575d04f5d48e6b3cb18e23d8a00653ae5348bcfe1035f792e956364",
+  "bytes": 12163160
+ },
+ "Greetings/55. Thank you/MVI_0058.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\55. Thank you\\MVI_0058.MOV",
+  "sha256": "58a0628626ae4a67e3ec619650f1f5a66bfd17858e04a40c8ae551d9e2ead048",
+  "bytes": 13534252
+ },
+ "Greetings/55. Thank you/MVI_0061.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\55. Thank you\\MVI_0061.MOV",
+  "sha256": "edaaedb99183ef4b4feaab0e40883e5db75c20de96d1e88ca4d8562b2efda910",
+  "bytes": 17957432
+ },
+ "Greetings/55. Thank you/MVI_0062.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\55. Thank you\\MVI_0062.MOV",
+  "sha256": "14364a2d791bfe02fa7a79d69fb1af7d87e13036d7821f582a59e16199e71c9f",
+  "bytes": 17267580
+ },
+ "Greetings/55. Thank you/MVI_0112.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\55. Thank you\\MVI_0112.MOV",
+  "sha256": "1bb3f9eaba2de30883c357583c70286cb66995d9348c2d1bd71966c6a03d2610",
+  "bytes": 16705156
+ },
+ "Greetings/55. Thank you/MVI_9949.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\55. Thank you\\MVI_9949.MOV",
+  "sha256": "0f5f74e86e149b1d50475d28c9ab9c2f6c17f83d1a8a67b1d6976619a80527be",
+  "bytes": 12565248
+ },
+ "Greetings/55. Thank you/MVI_9986.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\55. Thank you\\MVI_9986.MOV",
+  "sha256": "1846a2b304d110c3d12cd5e05da16637a9c36d0f83e8d781c3a1adee58b7787c",
+  "bytes": 12043648
+ },
+ "Greetings/55. Thank you/MVI_9950.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\55. Thank you\\MVI_9950.MOV",
+  "sha256": "a97fd3fe34c4511ff4f6a9fefe3d3b5d2fae08fd0cde4169aca2d14e137d26a5",
+  "bytes": 11518864
+ },
+ "Greetings/55. Thank you/MVI_0059.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\55. Thank you\\MVI_0059.MOV",
+  "sha256": "2d3729cd308395cabc8a2070355d6e47b7a32f16f3d929e5048a967cc5f2838a",
+  "bytes": 12591164
+ },
+ "Greetings/55. Thank you/MVI_9948.MOV": {
+  "source": "local copy from C:\\Users\\monik\\OneDrive\\Desktop\\sign language\\dataset\\raw\\Greetings\\55. Thank you\\MVI_9948.MOV",
+  "sha256": "916bacee008b83b3ea910a08478ce199045c438a1e05e76cb2188d9e38dcc50f",
+  "bytes": 11864028
+ }
+}

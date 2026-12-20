@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "1. Setup (first time)", "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File scripts\\setup.ps1", "problemMatcher": [] },
+    { "label": "2. Get dataset + train + evaluate", "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File scripts\\train.ps1", "problemMatcher": [] },
+    { "label": "Backend", "type": "shell", "isBackground": true,
+      "options": { "cwd": "${workspaceFolder}\\backend" },
+      "command": "..\\.venv\\Scripts\\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000",
+      "problemMatcher": [] },
+    { "label": "Frontend", "type": "shell", "isBackground": true,
+      "options": { "cwd": "${workspaceFolder}\\frontend" }, "command": "npm run dev", "problemMatcher": [] },
+    { "label": "3. Run app (backend + frontend)", "dependsOn": ["Backend", "Frontend"], "problemMatcher": [] },
+    { "label": "Run all tests", "type": "shell",
+      "command": ".venv\\Scripts\\python.exe tests\\run_all.py; cd frontend; npm test", "problemMatcher": [] }
+  ]
+}

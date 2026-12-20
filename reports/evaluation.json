@@ -1,0 +1,178 @@
+{
+  "created": "2026-12-17T15:40:29",
+  "classes": [
+    "Hello",
+    "Happy",
+    "Loud",
+    "Good Morning",
+    "Thank You"
+  ],
+  "train_accuracy": 0.96875,
+  "validation_accuracy": 0.800000011920929,
+  "validation_loss": 0.2868605852127075,
+  "test_accuracy": 0.7272727272727273,
+  "test_loss": 0.4202325642108917,
+  "test_videos": 11,
+  "correct_predictions": 8,
+  "incorrect_predictions": 3,
+  "precision_macro": 0.7,
+  "recall_macro": 0.8,
+  "f1_macro": 0.7333333333333333,
+  "precision_weighted": 0.5909090909090909,
+  "recall_weighted": 0.7272727272727273,
+  "f1_weighted": 0.6363636363636364,
+  "per_class": {
+    "Hello": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "Happy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "Loud": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "Good Morning": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 3.0
+    },
+    "Thank You": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      0,
+      3,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2
+    ]
+  ],
+  "inference_latency_ms_median": 1.58,
+  "inference_latency_ms_p95": 2.15,
+  "per_video_predictions": [
+    {
+      "video_id": "1_MVI_9369",
+      "expected": "Loud",
+      "predicted": "Loud",
+      "confidence": 0.9964,
+      "correct": true
+    },
+    {
+      "video_id": "3_MVI_5265",
+      "expected": "Happy",
+      "predicted": "Happy",
+      "confidence": 0.6536,
+      "correct": true
+    },
+    {
+      "video_id": "3_MVI_5342",
+      "expected": "Happy",
+      "predicted": "Happy",
+      "confidence": 0.9793,
+      "correct": true
+    },
+    {
+      "video_id": "48_MVI_0029",
+      "expected": "Hello",
+      "predicted": "Good Morning",
+      "confidence": 0.7258,
+      "correct": false
+    },
+    {
+      "video_id": "48_MVI_9914",
+      "expected": "Hello",
+      "predicted": "Good Morning",
+      "confidence": 0.6095,
+      "correct": false
+    },
+    {
+      "video_id": "48_MVI_9956",
+      "expected": "Hello",
+      "predicted": "Good Morning",
+      "confidence": 0.6173,
+      "correct": false
+    },
+    {
+      "video_id": "51_MVI_0043",
+      "expected": "Good Morning",
+      "predicted": "Good Morning",
+      "confidence": 0.7335,
+      "correct": true
+    },
+    {
+      "video_id": "51_MVI_0099",
+      "expected": "Good Morning",
+      "predicted": "Good Morning",
+      "confidence": 0.9777,
+      "correct": true
+    },
+    {
+      "video_id": "51_MVI_9934",
+      "expected": "Good Morning",
+      "predicted": "Good Morning",
+      "confidence": 0.5384,
+      "correct": true
+    },
+    {
+      "video_id": "55_MVI_0059",
+      "expected": "Thank You",
+      "predicted": "Thank You",
+      "confidence": 0.9944,
+      "correct": true
+    },
+    {
+      "video_id": "55_MVI_9948",
+      "expected": "Thank You",
+      "predicted": "Thank You",
+      "confidence": 0.9915,
+      "correct": true
+    }
+  ],
+  "notes": [
+    "Test accuracy is measured on held-out test videos never used for training, model selection or threshold calibration.",
+    "Live 'confidence' in the app is the model's softmax probability for one window, not a measured accuracy."
+  ]
+}

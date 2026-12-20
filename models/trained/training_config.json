@@ -1,0 +1,38 @@
+{
+  "created": "2026-12-17T15:39:38",
+  "selected_architecture": "lstm",
+  "max_epochs": 50,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "dropout": 0.4,
+  "early_stopping_patience": 10,
+  "seed": 42,
+  "optimizer": "Adam",
+  "loss": "sparse_categorical_crossentropy",
+  "augmentation": {
+    "copies_per_video": 10,
+    "jitter_std": 0.01,
+    "scale_range": [
+      0.92,
+      1.08
+    ],
+    "translate_std": 0.05,
+    "crop_min_fraction": 0.8,
+    "speed_jitter": 0.1,
+    "frame_dropout": 0.05,
+    "live_window_prob": 0.5,
+    "live_min_coverage": 0.75
+  },
+  "class_weight": {
+    "0": 1.28,
+    "1": 0.9142857142857143,
+    "2": 0.8,
+    "3": 1.0666666666666667,
+    "4": 1.0666666666666667
+  },
+  "train_videos": 32,
+  "train_sequences_after_augmentation": 352,
+  "validation_videos": 15,
+  "sequence_length": 30,
+  "features_per_frame": 225
+}

@@ -1,0 +1,12 @@
+{
+  "confidence_threshold": 0.8,
+  "stability_count": 3,
+  "min_hand_fraction": 0.4,
+  "min_window_fraction": 0.8,
+  "min_frames": 10,
+  "inference_interval_ms": 200,
+  "cooldown_ms": 1000,
+  "reset_no_hand_ms": 600,
+  "reset_steps": 3,
+  "calibrated_on": "validation split (15 videos), streamed simulation"
+}

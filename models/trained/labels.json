@@ -1,0 +1,40 @@
+{
+  "dataset": "INCLUDE",
+  "classes": [
+    {
+      "index": 0,
+      "id": "hello",
+      "official_label": "48. Hello",
+      "category": "Greetings",
+      "display_name": "Hello"
+    },
+    {
+      "index": 1,
+      "id": "happy",
+      "official_label": "3. happy",
+      "category": "Adjectives",
+      "display_name": "Happy"
+    },
+    {
+      "index": 2,
+      "id": "loud",
+      "official_label": "1. loud",
+      "category": "Adjectives",
+      "display_name": "Loud"
+    },
+    {
+      "index": 3,
+      "id": "good_morning",
+      "official_label": "51. Good Morning",
+      "category": "Greetings",
+      "display_name": "Good Morning"
+    },
+    {
+      "index": 4,
+      "id": "thank_you",
+      "official_label": "55. Thank you",
+      "category": "Greetings",
+      "display_name": "Thank You"
+    }
+  ]
+}

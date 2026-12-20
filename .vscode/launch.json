@@ -1,0 +1,10 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Backend (FastAPI)", "type": "debugpy", "request": "launch", "module": "uvicorn",
+      "args": ["app.main:app", "--host", "127.0.0.1", "--port", "8000"],
+      "cwd": "${workspaceFolder}/backend", "python": "${workspaceFolder}/.venv/Scripts/python.exe", "justMyCode": true },
+    { "name": "Train model", "type": "debugpy", "request": "launch", "module": "ml.train_model",
+      "cwd": "${workspaceFolder}", "python": "${workspaceFolder}/.venv/Scripts/python.exe", "console": "integratedTerminal" }
+  ]
+}

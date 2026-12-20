@@ -1,0 +1,89 @@
+{
+  "gestures": [
+    {
+      "id": "hello",
+      "display_name": "Hello",
+      "official_label": "48. Hello",
+      "source": "INCLUDE dataset, Greetings/48. Hello/MVI_0089.MOV",
+      "video": "videos/hello.mp4",
+      "contact_sheet": "contact_sheets/hello.jpg",
+      "split": "train",
+      "instructions": [
+        "Both hands are used in this sign.",
+        "The hand on the right side of the video stays low, near the waist, with a large movement.",
+        "The hand on the left side of the video reaches up to the face, with a large movement.",
+        "Start and finish with your hands resting, like picture 1 and picture 6.",
+        "Copy the hand shape you see in the middle pictures, then sign at the same speed as the video."
+      ],
+      "notes_source": "measured from MediaPipe landmarks of the reference video"
+    },
+    {
+      "id": "happy",
+      "display_name": "Happy",
+      "official_label": "3. happy",
+      "source": "INCLUDE dataset, Adjectives/3. happy/MVI_9455.MOV",
+      "video": "videos/happy.mp4",
+      "contact_sheet": "contact_sheets/happy.jpg",
+      "split": "train",
+      "instructions": [
+        "Both hands are used in this sign.",
+        "The hand on the right side of the video stays around the chest, with a large movement.",
+        "The hand on the left side of the video reaches the chin / neck, with a large movement.",
+        "Start and finish with your hands resting, like picture 1 and picture 6.",
+        "Copy the hand shape you see in the middle pictures, then sign at the same speed as the video."
+      ],
+      "notes_source": "measured from MediaPipe landmarks of the reference video"
+    },
+    {
+      "id": "loud",
+      "display_name": "Loud",
+      "official_label": "1. loud",
+      "source": "INCLUDE dataset, Adjectives/1. loud/MVI_9368.MOV",
+      "video": "videos/loud.mp4",
+      "contact_sheet": "contact_sheets/loud.jpg",
+      "split": "train",
+      "instructions": [
+        "Both hands are used in this sign.",
+        "The hand on the right side of the video stays around the chest, with a large movement.",
+        "The hand on the left side of the video reaches the chin / neck, with a large movement.",
+        "Start and finish with your hands resting, like picture 1 and picture 6.",
+        "Copy the hand shape you see in the middle pictures, then sign at the same speed as the video."
+      ],
+      "notes_source": "measured from MediaPipe landmarks of the reference video"
+    },
+    {
+      "id": "good_morning",
+      "display_name": "Good Morning",
+      "official_label": "51. Good Morning",
+      "source": "INCLUDE dataset, Greetings/51. Good Morning/MVI_0047.MOV",
+      "video": "videos/good_morning.mp4",
+      "contact_sheet": "contact_sheets/good_morning.jpg",
+      "split": "train",
+      "instructions": [
+        "Both hands are used in this sign.",
+        "The hand on the right side of the video stays low, near the waist, with a medium movement.",
+        "The hand on the left side of the video reaches the chin / neck, with a large movement.",
+        "Start and finish with your hands resting, like picture 1 and picture 6.",
+        "Copy the hand shape you see in the middle pictures, then sign at the same speed as the video."
+      ],
+      "notes_source": "measured from MediaPipe landmarks of the reference video"
+    },
+    {
+      "id": "thank_you",
+      "display_name": "Thank You",
+      "official_label": "55. Thank you",
+      "source": "INCLUDE dataset, Greetings/55. Thank you/MVI_0062.MOV",
+      "video": "videos/thank_you.mp4",
+      "contact_sheet": "contact_sheets/thank_you.jpg",
+      "split": "train",
+      "instructions": [
+        "Both hands are used in this sign.",
+        "The hand on the right side of the video stays around the chest, with a large movement.",
+        "The hand on the left side of the video stays around the chest, with a large movement.",
+        "Start and finish with your hands resting, like picture 1 and picture 6.",
+        "Copy the hand shape you see in the middle pictures, then sign at the same speed as the video."
+      ],
+      "notes_source": "measured from MediaPipe landmarks of the reference video"
+    }
+  ]
+}

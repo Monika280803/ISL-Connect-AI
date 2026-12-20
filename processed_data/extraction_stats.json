@@ -1,0 +1,409 @@
+{
+ "failures": [],
+ "Greetings/48. Hello/MVI_0037.MOV": {
+  "frames": 29,
+  "duration_ms": 1880.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.5
+ },
+ "Greetings/48. Hello/MVI_0089.MOV": {
+  "frames": 41,
+  "duration_ms": 2680.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 3.3
+ },
+ "Greetings/48. Hello/MVI_9915.MOV": {
+  "frames": 31,
+  "duration_ms": 2000.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.7
+ },
+ "Greetings/48. Hello/MVI_9916.MOV": {
+  "frames": 30,
+  "duration_ms": 1960.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.4
+ },
+ "Greetings/48. Hello/MVI_9954.MOV": {
+  "frames": 41,
+  "duration_ms": 2680.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.9
+ },
+ "Greetings/48. Hello/MVI_9955.MOV": {
+  "frames": 50,
+  "duration_ms": 3280.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 3.5
+ },
+ "Greetings/48. Hello/MVI_0039.MOV": {
+  "frames": 31,
+  "duration_ms": 2000.0,
+  "hand_frame_fraction": 0.9032258064516129,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.4
+ },
+ "Greetings/48. Hello/MVI_9984.MOV": {
+  "frames": 28,
+  "duration_ms": 1800.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.3
+ },
+ "Greetings/48. Hello/MVI_0029.MOV": {
+  "frames": 38,
+  "duration_ms": 2480.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.8
+ },
+ "Greetings/48. Hello/MVI_9914.MOV": {
+  "frames": 32,
+  "duration_ms": 2080.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.4
+ },
+ "Greetings/48. Hello/MVI_9956.MOV": {
+  "frames": 46,
+  "duration_ms": 3000.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 3.1
+ },
+ "Adjectives/3. happy/MVI_5183.MOV": {
+  "frames": 43,
+  "duration_ms": 2800.0,
+  "hand_frame_fraction": 0.8604651162790697,
+  "pose_frame_fraction": 1.0,
+  "seconds": 3.1
+ },
+ "Adjectives/3. happy/MVI_5341.MOV": {
+  "frames": 25,
+  "duration_ms": 1600.0,
+  "hand_frame_fraction": 0.76,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.0
+ },
+ "Adjectives/3. happy/MVI_5184.MOV": {
+  "frames": 41,
+  "duration_ms": 2680.0,
+  "hand_frame_fraction": 0.8780487804878049,
+  "pose_frame_fraction": 1.0,
+  "seconds": 3.0
+ },
+ "Adjectives/3. happy/MVI_9297.MOV": {
+  "frames": 29,
+  "duration_ms": 1880.0,
+  "hand_frame_fraction": 0.7586206896551724,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.3
+ },
+ "Adjectives/3. happy/MVI_5343.MOV": {
+  "frames": 44,
+  "duration_ms": 2880.0,
+  "hand_frame_fraction": 0.8863636363636364,
+  "pose_frame_fraction": 1.0,
+  "seconds": 3.1
+ },
+ "Adjectives/3. happy/MVI_9376.MOV": {
+  "frames": 22,
+  "duration_ms": 1400.0,
+  "hand_frame_fraction": 0.6363636363636364,
+  "pose_frame_fraction": 1.0,
+  "seconds": 1.8
+ },
+ "Adjectives/3. happy/MVI_9455.MOV": {
+  "frames": 31,
+  "duration_ms": 2000.0,
+  "hand_frame_fraction": 0.6451612903225806,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.4
+ },
+ "Adjectives/3. happy/MVI_9540.MOV": {
+  "frames": 30,
+  "duration_ms": 1960.0,
+  "hand_frame_fraction": 0.8333333333333334,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.3
+ },
+ "Adjectives/3. happy/MVI_9541.MOV": {
+  "frames": 34,
+  "duration_ms": 2200.0,
+  "hand_frame_fraction": 0.7941176470588235,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.6
+ },
+ "Adjectives/3. happy/MVI_9456.MOV": {
+  "frames": 26,
+  "duration_ms": 1680.0,
+  "hand_frame_fraction": 0.6538461538461539,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.1
+ },
+ "Adjectives/3. happy/MVI_5265.MOV": {
+  "frames": 29,
+  "duration_ms": 1880.0,
+  "hand_frame_fraction": 0.7586206896551724,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.3
+ },
+ "Adjectives/3. happy/MVI_5342.MOV": {
+  "frames": 32,
+  "duration_ms": 2080.0,
+  "hand_frame_fraction": 0.8125,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.5
+ },
+ "Adjectives/1. loud/MVI_5178.MOV": {
+  "frames": 38,
+  "duration_ms": 2480.0,
+  "hand_frame_fraction": 0.868421052631579,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.8
+ },
+ "Adjectives/1. loud/MVI_5179.MOV": {
+  "frames": 40,
+  "duration_ms": 2600.0,
+  "hand_frame_fraction": 0.95,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.9
+ },
+ "Adjectives/1. loud/MVI_5336.MOV": {
+  "frames": 25,
+  "duration_ms": 1600.0,
+  "hand_frame_fraction": 0.76,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.0
+ },
+ "Adjectives/1. loud/MVI_9291.MOV": {
+  "frames": 38,
+  "duration_ms": 2480.0,
+  "hand_frame_fraction": 0.8421052631578947,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.9
+ },
+ "Adjectives/1. loud/MVI_9368.MOV": {
+  "frames": 28,
+  "duration_ms": 1800.0,
+  "hand_frame_fraction": 0.8571428571428571,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.4
+ },
+ "Adjectives/1. loud/MVI_9370.MOV": {
+  "frames": 28,
+  "duration_ms": 1800.0,
+  "hand_frame_fraction": 0.6785714285714286,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.1
+ },
+ "Adjectives/1. loud/MVI_9449.MOV": {
+  "frames": 28,
+  "duration_ms": 1800.0,
+  "hand_frame_fraction": 0.7142857142857143,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.2
+ },
+ "Adjectives/1. loud/MVI_9450.MOV": {
+  "frames": 30,
+  "duration_ms": 1960.0,
+  "hand_frame_fraction": 0.7666666666666667,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.3
+ },
+ "Adjectives/1. loud/MVI_9534.MOV": {
+  "frames": 34,
+  "duration_ms": 2200.0,
+  "hand_frame_fraction": 0.8529411764705882,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.5
+ },
+ "Adjectives/1. loud/MVI_9535.MOV": {
+  "frames": 39,
+  "duration_ms": 2560.0,
+  "hand_frame_fraction": 0.9743589743589743,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.9
+ },
+ "Adjectives/1. loud/MVI_9536.MOV": {
+  "frames": 34,
+  "duration_ms": 2200.0,
+  "hand_frame_fraction": 0.9411764705882353,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.5
+ },
+ "Adjectives/1. loud/MVI_9369.MOV": {
+  "frames": 29,
+  "duration_ms": 1880.0,
+  "hand_frame_fraction": 0.7931034482758621,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.3
+ },
+ "Greetings/51. Good Morning/MVI_0044.MOV": {
+  "frames": 51,
+  "duration_ms": 3360.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 3.6
+ },
+ "Greetings/51. Good Morning/MVI_0045.MOV": {
+  "frames": 54,
+  "duration_ms": 3560.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 3.9
+ },
+ "Greetings/51. Good Morning/MVI_0046.MOV": {
+  "frames": 37,
+  "duration_ms": 2400.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.8
+ },
+ "Greetings/51. Good Morning/MVI_0047.MOV": {
+  "frames": 35,
+  "duration_ms": 2280.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.6
+ },
+ "Greetings/51. Good Morning/MVI_0098.MOV": {
+  "frames": 40,
+  "duration_ms": 2600.0,
+  "hand_frame_fraction": 0.425,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.7
+ },
+ "Greetings/51. Good Morning/MVI_9932.MOV": {
+  "frames": 34,
+  "duration_ms": 2200.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.6
+ },
+ "Greetings/51. Good Morning/MVI_9968.MOV": {
+  "frames": 42,
+  "duration_ms": 2760.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 3.0
+ },
+ "Greetings/51. Good Morning/MVI_9993.MOV": {
+  "frames": 38,
+  "duration_ms": 2480.0,
+  "hand_frame_fraction": 0.9473684210526315,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.8
+ },
+ "Greetings/51. Good Morning/MVI_9971.MOV": {
+  "frames": 45,
+  "duration_ms": 2960.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 3.2
+ },
+ "Greetings/51. Good Morning/MVI_0043.MOV": {
+  "frames": 50,
+  "duration_ms": 3280.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 3.6
+ },
+ "Greetings/51. Good Morning/MVI_0099.MOV": {
+  "frames": 40,
+  "duration_ms": 2600.0,
+  "hand_frame_fraction": 0.575,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.7
+ },
+ "Greetings/51. Good Morning/MVI_9934.MOV": {
+  "frames": 34,
+  "duration_ms": 2200.0,
+  "hand_frame_fraction": 1.0,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.5
+ },
+ "Greetings/55. Thank you/MVI_0006.MOV": {
+  "frames": 32,
+  "duration_ms": 2080.0,
+  "hand_frame_fraction": 0.84375,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.4
+ },
+ "Greetings/55. Thank you/MVI_0007.MOV": {
+  "frames": 34,
+  "duration_ms": 2200.0,
+  "hand_frame_fraction": 0.8823529411764706,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.6
+ },
+ "Greetings/55. Thank you/MVI_0058.MOV": {
+  "frames": 36,
+  "duration_ms": 2360.0,
+  "hand_frame_fraction": 0.8055555555555556,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.6
+ },
+ "Greetings/55. Thank you/MVI_0061.MOV": {
+  "frames": 49,
+  "duration_ms": 3200.0,
+  "hand_frame_fraction": 0.8571428571428571,
+  "pose_frame_fraction": 1.0,
+  "seconds": 3.4
+ },
+ "Greetings/55. Thank you/MVI_0062.MOV": {
+  "frames": 47,
+  "duration_ms": 3080.0,
+  "hand_frame_fraction": 0.8723404255319149,
+  "pose_frame_fraction": 1.0,
+  "seconds": 3.4
+ },
+ "Greetings/55. Thank you/MVI_9949.MOV": {
+  "frames": 34,
+  "duration_ms": 2200.0,
+  "hand_frame_fraction": 0.7647058823529411,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.5
+ },
+ "Greetings/55. Thank you/MVI_0112.MOV": {
+  "frames": 45,
+  "duration_ms": 2960.0,
+  "hand_frame_fraction": 0.6888888888888889,
+  "pose_frame_fraction": 1.0,
+  "seconds": 3.4
+ },
+ "Greetings/55. Thank you/MVI_9986.MOV": {
+  "frames": 34,
+  "duration_ms": 2200.0,
+  "hand_frame_fraction": 0.7941176470588235,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.4
+ },
+ "Greetings/55. Thank you/MVI_9950.MOV": {
+  "frames": 31,
+  "duration_ms": 2000.0,
+  "hand_frame_fraction": 0.7741935483870968,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.3
+ },
+ "Greetings/55. Thank you/MVI_0059.MOV": {
+  "frames": 34,
+  "duration_ms": 2200.0,
+  "hand_frame_fraction": 0.8235294117647058,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.5
+ },
+ "Greetings/55. Thank you/MVI_9948.MOV": {
+  "frames": 32,
+  "duration_ms": 2080.0,
+  "hand_frame_fraction": 0.75,
+  "pose_frame_fraction": 1.0,
+  "seconds": 2.4
+ }
+}

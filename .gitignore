@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Node
+frontend/node_modules/
+frontend/dist/
+# Runtime
+.run/
+*.part
+# Large data (download/regenerate locally; do not commit dataset videos)
+dataset/raw/
+dataset/downloads/
+processed_data/*/
+models/checkpoints/
+models/previous/
+gesture_practice/videos/
+reports/pytest_results.xml
+.env

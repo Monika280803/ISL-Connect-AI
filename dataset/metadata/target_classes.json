@@ -1,0 +1,15 @@
+{
+  "dataset": "INCLUDE (AI4Bharat)",
+  "note": "Official folder names verified against the official INCLUDE split lists (include_train/val/test.txt). display_name is what the app shows.",
+  "classes": [
+    {"id": "hello",        "official_label": "48. Hello",        "category": "Greetings",  "display_name": "Hello"},
+    {"id": "happy",        "official_label": "3. happy",         "category": "Adjectives", "display_name": "Happy"},
+    {"id": "loud",         "official_label": "1. loud",          "category": "Adjectives", "display_name": "Loud"},
+    {"id": "good_morning", "official_label": "51. Good Morning", "category": "Greetings",  "display_name": "Good Morning"},
+    {"id": "thank_you",    "official_label": "55. Thank you",    "category": "Greetings",  "display_name": "Thank You"}
+  ],
+  "reference_videos": {
+    "loud": "MVI_9368.MOV", "happy": "MVI_9455.MOV", "hello": "MVI_0089.MOV",
+    "good_morning": "MVI_0047.MOV", "thank_you": "MVI_0062.MOV"
+  }
+}
