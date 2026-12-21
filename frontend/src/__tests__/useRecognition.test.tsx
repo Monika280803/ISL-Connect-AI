@@ -43,6 +43,7 @@ describe('useRecognition WebSocket lifecycle', () => {
       videoRef: { current: null },
       cameraStatus: 'off',
       cameraMode: 'browser',
+      frameConsent: false,
       onAccepted: vi.fn(),
     }), { wrapper })
 

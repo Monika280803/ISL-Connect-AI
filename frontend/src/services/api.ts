@@ -1,11 +1,18 @@
-// REST calls to the local FastAPI backend (proxied by Vite, so paths are same-origin).
+// REST calls use same-origin paths in development and the configured API in production.
 import type { GestureInfo, Health } from '../types'
 
-async function getJson<T>(path: string, timeoutMs = 5000): Promise<T> {
+const API_BASE_URL = (import.meta.env.VITE_API_URL || '').replace(/\/+$/, '')
+
+export function backendUrl(path: string): string {
+  if (/^https?:\/\//i.test(path)) return path
+  return `${API_BASE_URL}${path.startsWith('/') ? path : `/${path}`}`
+}
+
+async function getJson<T>(path: string, timeoutMs = 15000): Promise<T> {
   const ctrl = new AbortController()
   const t = setTimeout(() => ctrl.abort(), timeoutMs)
   try {
-    const res = await fetch(path, { signal: ctrl.signal })
+    const res = await fetch(backendUrl(path), { signal: ctrl.signal })
     if (!res.ok) throw new Error(`${res.status} ${res.statusText}`)
     return (await res.json()) as T
   } finally {
@@ -17,7 +24,7 @@ async function postJson<T>(path: string, body?: unknown, timeoutMs = 10000): Pro
   const ctrl = new AbortController()
   const t = setTimeout(() => ctrl.abort(), timeoutMs)
   try {
-    const res = await fetch(path, {
+    const res = await fetch(backendUrl(path), {
       method: 'POST', signal: ctrl.signal,
       headers: { 'Content-Type': 'application/json' },
       body: body === undefined ? undefined : JSON.stringify(body),
@@ -31,8 +38,8 @@ async function postJson<T>(path: string, body?: unknown, timeoutMs = 10000): Pro
 }
 
 export const api = {
-  health: () => getJson<Health>('/api/health', 3000),
-  gestures: () => getJson<GestureInfo[]>('/api/gestures'),
+  health: () => getJson<Health>('/api/health', 15000),
+  gestures: () => getJson<GestureInfo[]>('/api/gestures', 120000),
   modelInfo: () => getJson<Record<string, unknown>>('/api/model/info'),
   performance: () => getJson<Record<string, any>>('/api/model/performance'),
   history: () => getJson<Record<string, any>>('/api/model/history'),

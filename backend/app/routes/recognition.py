@@ -45,6 +45,11 @@ def parse_frame(data: bytes):
 
 @router.websocket("/ws/recognition")
 async def recognition_ws(ws: WebSocket):
+    origin = ws.headers.get("origin", "").rstrip("/")
+    if origin not in config.FRONTEND_ORIGINS:
+        log.warning("Rejected WebSocket connection from untrusted origin %r", origin or None)
+        await ws.close(code=1008, reason="Origin not allowed")
+        return
     await ws.accept()
     sid = uuid.uuid4().hex[:8]
     try:

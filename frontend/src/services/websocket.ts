@@ -21,6 +21,8 @@ export interface SocketHandlers {
 }
 
 export function wsUrl(path = '/ws/recognition'): string {
+  const configuredUrl = import.meta.env.VITE_WS_URL?.trim()
+  if (configuredUrl) return configuredUrl
   const proto = window.location.protocol === 'https:' ? 'wss:' : 'ws:'
   return `${proto}//${window.location.host}${path}`
 }
@@ -82,7 +84,7 @@ export class RecognitionSocket {
 
   private scheduleReconnect() {
     if (this.retryTimer) return
-    const delay = Math.min(10000, 1000 * 2 ** this.retry)
+    const delay = Math.min(30000, 1000 * 2 ** Math.min(this.retry, 5))
     this.retry += 1
     this.retryTimer = setTimeout(() => { this.retryTimer = null; if (!this.closedByUser) this.connect() }, delay)
   }

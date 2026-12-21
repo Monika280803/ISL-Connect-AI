@@ -22,6 +22,7 @@ export default function Translate({ gestures, onLearn }: { gestures: GestureInfo
   const [current, setCurrent] = useState<string | null>(null)
   const [showLandmarks, setShowLandmarks] = useState(true)
   const [mirror, setMirror] = useState(true)
+  const [frameConsent, setFrameConsent] = useState(false)
   const speakRef = useRef(speech)
   speakRef.current = speech
 
@@ -34,7 +35,14 @@ export default function Translate({ gestures, onLearn }: { gestures: GestureInfo
     if (speakRef.current.settings.autoSpeak) speakRef.current.speak(word)
   }, [])
 
-  const rec = useRecognition({ videoRef: cam.videoRef, cameraStatus: cam.status, cameraMode: cam.mode, onAccepted })
+  const rec = useRecognition({
+    videoRef: cam.videoRef, cameraStatus: cam.status, cameraMode: cam.mode, frameConsent, onAccepted,
+  })
+
+  const changeFrameConsent = (consent: boolean) => {
+    setFrameConsent(consent)
+    if (!consent) void cam.stop()
+  }
 
   // "Please try again": the model keeps running on visible hands without accepting anything
   const lowConfRun = useRef(0)
@@ -72,7 +80,8 @@ export default function Translate({ gestures, onLearn }: { gestures: GestureInfo
 
       <div className="grid gap-3 lg:grid-cols-[3fr_2fr]">
         <CameraPanel cam={cam} result={rec.result} showLandmarks={showLandmarks} setShowLandmarks={setShowLandmarks}
-          mirror={mirror} setMirror={setMirror} status={status} />
+          mirror={mirror} setMirror={setMirror} status={status} frameConsent={frameConsent}
+          onFrameConsentChange={changeFrameConsent} />
         <RecognitionPanel current={current} text={text} setText={setText} history={history} speech={speech}
           onUndo={() => setText((t) => undoLastWord(t, knownNames))}
           onClear={() => { setText(''); setCurrent(null) }} />

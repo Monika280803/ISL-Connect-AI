@@ -16,11 +16,12 @@ interface Options {
   videoRef: React.RefObject<HTMLVideoElement | null>
   cameraStatus: CameraStatus
   cameraMode: CameraMode
+  frameConsent: boolean
   targetFps?: number
   onAccepted: (label: string) => void
 }
 
-export function useRecognition({ videoRef, cameraStatus, cameraMode, targetFps = 12, onAccepted }: Options) {
+export function useRecognition({ videoRef, cameraStatus, cameraMode, frameConsent, targetFps = 12, onAccepted }: Options) {
   const [socketStatus, setSocketStatus] = useState<SocketStatus>('connecting')
   const [ready, setReady] = useState<ReadyMessage | null>(null)
   const [result, setResult] = useState<RecognitionResult | null>(null)
@@ -98,7 +99,7 @@ export function useRecognition({ videoRef, cameraStatus, cameraMode, targetFps =
 
   // frame sampling loop (browser camera only)
   useEffect(() => {
-    if (cameraStatus !== 'ready' || cameraMode !== 'browser' || socketStatus !== 'open') return
+    if (!frameConsent || cameraStatus !== 'ready' || cameraMode !== 'browser' || socketStatus !== 'open') return
     let cancelled = false
     let busyEncoding = false
     const interval = 1000 / targetFps
@@ -120,6 +121,7 @@ export function useRecognition({ videoRef, cameraStatus, cameraMode, targetFps =
         try {
           if (!blob || cancelled) return
           const buf = await blob.arrayBuffer()
+          if (cancelled) return
           frameIdRef.current = (frameIdRef.current + 1) >>> 0
           if (sock.sendFrame(encodeFrame(frameIdRef.current, ts, buf))) {
             sentRef.current += 1
@@ -129,7 +131,7 @@ export function useRecognition({ videoRef, cameraStatus, cameraMode, targetFps =
       }, 'image/jpeg', JPEG_QUALITY)
     }, interval)
     return () => { cancelled = true; clearInterval(timer) }
-  }, [cameraStatus, cameraMode, socketStatus, targetFps, videoRef])
+  }, [frameConsent, cameraStatus, cameraMode, socketStatus, targetFps, videoRef])
 
   const reconnect = useCallback(() => { sockRef.current?.close(); sockRef.current?.connect() }, [])
   const resetBuffer = useCallback(() => sockRef.current?.command('reset'), [])

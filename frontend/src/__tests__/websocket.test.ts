@@ -1,5 +1,19 @@
 import { describe, expect, it, vi } from 'vitest'
-import { encodeFrame, FRAME_HEADER_BYTES, RecognitionSocket } from '../services/websocket'
+import { encodeFrame, FRAME_HEADER_BYTES, RecognitionSocket, wsUrl } from '../services/websocket'
+
+describe('WebSocket URL configuration', () => {
+  it('uses the configured production endpoint when provided', () => {
+    vi.stubEnv('VITE_WS_URL', 'wss://isl-connect-ai-backend.onrender.com/ws/recognition')
+    expect(wsUrl()).toBe('wss://isl-connect-ai-backend.onrender.com/ws/recognition')
+    vi.unstubAllEnvs()
+  })
+
+  it('uses the same-origin development proxy when no production URL is configured', () => {
+    const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:'
+    const expected = import.meta.env.VITE_WS_URL?.trim() || `${protocol}//${window.location.host}/ws/recognition`
+    expect(wsUrl()).toBe(expected)
+  })
+})
 
 describe('frame encoding', () => {
   it('uses the backend header layout <uint32 id><float64 ts>', () => {

@@ -2,12 +2,13 @@ import { AlertTriangle, CameraOff, CheckCircle2, Hand, Loader2, Sparkles, Unplug
 import type { CameraStatus, RecognitionResult, SocketStatus } from '../types'
 
 export type FriendlyStatus =
-  | 'camera_off' | 'starting' | 'ready' | 'looking' | 'recognized' | 'try_again'
+  | 'camera_off' | 'starting' | 'connecting' | 'ready' | 'looking' | 'recognized' | 'try_again'
   | 'camera_unavailable' | 'disconnected' | 'model_missing'
 
 const STYLE: Record<FriendlyStatus, { text: string; icon: typeof Hand; cls: string; spin?: boolean }> = {
   camera_off: { text: 'Camera is off', icon: CameraOff, cls: 'bg-slate-100 text-slate-800 border-slate-300' },
   starting: { text: 'Starting your camera…', icon: Loader2, cls: 'bg-brand-sky text-sky-900 border-sky-300', spin: true },
+  connecting: { text: 'Connecting to recognition service…', icon: Loader2, cls: 'bg-brand-sky text-sky-900 border-sky-300', spin: true },
   ready: { text: 'Ready! Show a sign', icon: Sparkles, cls: 'bg-brand-lavender text-violet-900 border-violet-300' },
   looking: { text: 'Looking for your hands', icon: Hand, cls: 'bg-brand-yellow text-amber-900 border-amber-300' },
   recognized: { text: 'Sign recognized', icon: CheckCircle2, cls: 'bg-emerald-100 text-emerald-900 border-emerald-400' },
@@ -22,6 +23,7 @@ export function friendlyStatus(camera: CameraStatus, socket: SocketStatus, r: Re
   if (camera === 'error') return 'camera_unavailable'
   if (camera === 'off') return 'camera_off'
   if (camera === 'starting') return 'starting'
+  if (socket === 'connecting') return 'connecting'
   if (socket !== 'open') return 'disconnected'
   if (recentlyAccepted) return 'recognized'
   if (r && !r.model_loaded) return 'model_missing'

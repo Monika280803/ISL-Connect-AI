@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { Camera, CameraOff, Loader2, RefreshCw, Settings2, Video } from 'lucide-react'
 import { drawLandmarks } from '../lib/overlay'
+import { backendUrl } from '../services/api'
 import type { useCamera } from '../hooks/useCamera'
 import type { RecognitionResult } from '../types'
 import StatusIndicator, { type FriendlyStatus } from './StatusIndicator'
@@ -15,12 +16,18 @@ interface Props {
   mirror: boolean
   setMirror: (v: boolean) => void
   status: FriendlyStatus
+  frameConsent: boolean
+  onFrameConsentChange: (v: boolean) => void
 }
 
-export default function CameraPanel({ cam, result, showLandmarks, setShowLandmarks, mirror, setMirror, status }: Props) {
+export default function CameraPanel({
+  cam, result, showLandmarks, setShowLandmarks, mirror, setMirror, status, frameConsent, onFrameConsentChange,
+}: Props) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null)
   const isLocal = cam.mode === 'local_opencv'
   const on = cam.status === 'ready'
+  const startCamera = () => { if (frameConsent) void cam.start() }
+  const restartCamera = () => { if (frameConsent) void cam.restart() }
 
   useEffect(() => {
     const c = canvasRef.current
@@ -44,7 +51,7 @@ export default function CameraPanel({ cam, result, showLandmarks, setShowLandmar
         <video ref={cam.videoRef} autoPlay playsInline muted aria-label="Live camera preview"
           className={`absolute inset-0 h-full w-full object-cover ${flip} ${on && !isLocal ? '' : 'invisible'}`} />
         {isLocal && on && (
-          <img src="/api/camera/local/stream" alt="Live camera preview from the computer camera"
+          <img src={backendUrl('/api/camera/local/stream')} alt="Live camera preview from the computer camera"
             className={`absolute inset-0 h-full w-full object-cover ${flip}`} />
         )}
         <canvas ref={canvasRef} aria-hidden className={`pointer-events-none absolute inset-0 h-full w-full ${flip}`} />
@@ -62,22 +69,35 @@ export default function CameraPanel({ cam, result, showLandmarks, setShowLandmar
                 <CameraOff className="h-12 w-12 text-red-300" aria-hidden />
                 <p className="text-lg font-semibold">Camera unavailable</p>
                 <p className="text-base text-slate-100">{cam.error}</p>
-                <button className="btn-primary" onClick={cam.restart}><RefreshCw className="h-5 w-5" aria-hidden />Try again</button>
+                <button className="btn-primary" onClick={restartCamera} disabled={!frameConsent}><RefreshCw className="h-5 w-5" aria-hidden />Try again</button>
               </div>
             ) : (
               <div className="flex flex-col items-center gap-3">
                 <Camera className="h-14 w-14 text-sky-200" aria-hidden />
                 <p className="text-lg font-semibold">Your camera is off</p>
-                <p className="text-sm text-sky-100">Press Start Camera. Video stays on this computer.</p>
+                <p className="text-sm text-sky-100">Press Start Camera when you are ready to practise.</p>
               </div>
             )}
           </div>
         )}
       </div>
 
+      <div className="mt-2 rounded-xl border border-sky-200 bg-sky-50 p-3 text-sm text-slate-800">
+        <p className="mb-2">
+          Camera frames are processed by the configured backend (cloud-hosted in production) for real-time sign
+          recognition only after you consent. The app does not save them as recordings.
+        </p>
+        <label className="flex cursor-pointer items-start gap-2 font-semibold">
+          <input type="checkbox" className="mt-0.5 h-5 w-5 accent-violet-700" checked={frameConsent}
+            onChange={(e) => onFrameConsentChange(e.target.checked)} />
+          I agree to process camera frames with the recognition backend.
+        </label>
+      </div>
+
       <div className="mt-2.5 flex flex-wrap items-center gap-2">
         {!on && cam.status !== 'starting' && (
-          <button className="btn-green px-5 text-lg" onClick={cam.start}><Camera className="h-5 w-5" aria-hidden />Start Camera</button>
+          <button className="btn-green px-5 text-lg disabled:cursor-not-allowed disabled:opacity-50" onClick={startCamera}
+            disabled={!frameConsent}><Camera className="h-5 w-5" aria-hidden />Start Camera</button>
         )}
         {cam.status === 'starting' && (
           <button className="btn-soft" onClick={cam.stop}><CameraOff className="h-5 w-5" aria-hidden />Cancel</button>
@@ -85,7 +105,7 @@ export default function CameraPanel({ cam, result, showLandmarks, setShowLandmar
         {on && (
           <>
             <button className="btn-danger" onClick={cam.stop}><CameraOff className="h-5 w-5" aria-hidden />Stop Camera</button>
-            <button className="btn-soft" onClick={cam.restart}><RefreshCw className="h-5 w-5" aria-hidden />Restart</button>
+            <button className="btn-soft" onClick={restartCamera} disabled={!frameConsent}><RefreshCw className="h-5 w-5" aria-hidden />Restart</button>
           </>
         )}
         <label className="ml-auto flex cursor-pointer items-center gap-2 rounded-xl bg-brand-lavender px-3 py-2 font-semibold text-violet-900">

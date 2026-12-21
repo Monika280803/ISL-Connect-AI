@@ -17,7 +17,10 @@ PROCESSED_DIR = PROJECT_ROOT / "processed_data"
 DATASET_DIR = PROJECT_ROOT / "dataset"
 
 FRONTEND_ORIGINS = [o.strip() for o in os.getenv(
-    "ISL_FRONTEND_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173").split(",") if o.strip()]
+    "ISL_FRONTEND_ORIGINS",
+    "http://localhost:5173,http://127.0.0.1:5173,https://isl-connect-ai.vercel.app",
+).split(",") if o.strip()]
+FRONTEND_ORIGINS = [origin.rstrip("/") for origin in FRONTEND_ORIGINS]
 
 MAX_FRAME_BYTES = int(os.getenv("ISL_MAX_FRAME_BYTES", 1_000_000))   # 1 MB per JPEG frame
 MAX_SESSIONS = int(os.getenv("ISL_MAX_SESSIONS", 4))

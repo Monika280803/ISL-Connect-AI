@@ -14,7 +14,7 @@ const FIXES: [string, string][] = [
   ['Poor lighting', 'Face a window or a lamp. Avoid a bright light behind you.'],
   ['My hands are outside the frame', 'Move back until both hands are visible with your arms raised. The status says "Looking for your hands" when none are seen.'],
   ['My sign is not recognized', 'Watch the Learn Signs video and copy the movement. Start and end with hands down, sign at a normal speed. Only five signs are supported, and the model was trained on a small dataset, so it will sometimes miss or confuse signs.'],
-  ['"Recognition service disconnected"', 'The backend (Python) is not running. Start it with scripts\\start.ps1. The camera still works without it.'],
+  ['"Recognition service disconnected"', 'The cloud service may be waking after inactivity. Wait for automatic reconnect; the free-tier backend can take about a minute to start. If it stays disconnected, open Developer Diagnostics and press Reconnect. In local development, start the backend with scripts\\start.ps1.'],
   ['No sound', 'Check Mute is off and the computer volume is up. Press "Test speech" in Speech settings. Browsers only allow speech after you click on the page once. Some voices need internet; choose a voice marked "on this computer" or the offline computer speech engine.'],
 ]
 
@@ -48,7 +48,10 @@ export default function Help() {
           ))}
         </div>
       </section>
-      <p className="text-sm text-slate-700">Privacy: camera video is processed only on this computer. Nothing is recorded or uploaded, and no account is needed.</p>
+      <p className="text-sm text-slate-700">
+        Privacy: webcam frames are sent to the configured recognition backend (cloud-hosted in production) only after
+        you check the consent box. Unchecking it stops the camera and frame processing; frames are not saved as recordings by the app.
+      </p>
     </div>
   )
 }

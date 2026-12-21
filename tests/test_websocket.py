@@ -8,6 +8,7 @@ import cv2
 import numpy as np
 import pytest
 from fastapi.testclient import TestClient
+from starlette.websockets import WebSocketDisconnect
 
 from app import state
 from app.main import app
@@ -23,8 +24,23 @@ def frame_msg(img, fid, ts, quality=80):
 
 @pytest.fixture
 def client():
-    with TestClient(app) as c:
+    with TestClient(app, headers={"origin": "http://localhost:5173"}) as c:
         yield c
+
+
+def test_rejects_untrusted_websocket_origin():
+    with TestClient(app) as c:
+        with pytest.raises(WebSocketDisconnect) as exc:
+            with c.websocket_connect("/ws/recognition", headers={"origin": "https://untrusted.example"}):
+                pass
+    assert exc.value.code == 1008
+
+
+def test_accepts_production_vercel_origin(client):
+    with client.websocket_connect(
+        "/ws/recognition", headers={"origin": "https://isl-connect-ai.vercel.app"}
+    ) as ws:
+        assert ws.receive_json()["type"] == "ready"
 
 
 @pytest.fixture
@@ -70,6 +86,8 @@ def test_invalid_frames_keep_connection_open(client):
 
 def test_disconnect_during_ready_releases_session(client, loaded_model):
     class DisconnectDuringReady:
+        headers = {"origin": "http://localhost:5173"}
+
         async def accept(self):
             pass
 

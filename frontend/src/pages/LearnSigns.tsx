@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { AlertTriangle, BookOpen, Hand, RotateCcw } from 'lucide-react'
 import { CARD_COLORS } from '../components/GestureCard'
+import { backendUrl } from '../services/api'
 import type { GestureInfo } from '../types'
 
 function SignCard({ g, index, highlight, onPractice }: { g: GestureInfo; index: number; highlight: boolean; onPractice: () => void }) {
@@ -20,7 +21,7 @@ function SignCard({ g, index, highlight, onPractice }: { g: GestureInfo; index: 
         <div>
           {g.reference_video ? (
             <>
-              <video ref={videoRef} src={g.reference_video} controls playsInline muted preload="metadata"
+              <video ref={videoRef} src={backendUrl(g.reference_video)} controls playsInline muted preload="metadata"
                 className="aspect-video w-full rounded-xl bg-black" aria-label={`Reference video for ${g.display_name}`} />
               <button className="btn-soft mt-2 py-1.5 text-sm" onClick={replay}><RotateCcw className="h-4 w-4" aria-hidden />Replay video</button>
             </>
@@ -31,7 +32,7 @@ function SignCard({ g, index, highlight, onPractice }: { g: GestureInfo; index: 
         <div className="space-y-2">
           {g.contact_sheet && (
             <figure>
-              <img src={g.contact_sheet} alt={`Six frames in order showing the ${g.display_name} sign from start to end`}
+              <img src={backendUrl(g.contact_sheet)} alt={`Six frames in order showing the ${g.display_name} sign from start to end`}
                 className="w-full rounded-xl bg-white" />
               <figcaption className="text-xs opacity-80">Frames 1 → 6, left to right, top to bottom (from the reference video).</figcaption>
             </figure>

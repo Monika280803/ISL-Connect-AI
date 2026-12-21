@@ -1,4 +1,5 @@
 import { PlayCircle } from 'lucide-react'
+import { backendUrl } from '../services/api'
 
 export const CARD_COLORS = [
   'bg-brand-sky border-sky-300 text-sky-950',
@@ -15,7 +16,7 @@ export default function GestureCard({ name, index, image, onOpen }: Props) {
     <button onClick={onOpen} aria-label={`Learn the sign ${name}`}
       className={`card flex items-center gap-3 border-2 p-2 text-left transition-transform hover:-translate-y-0.5 ${CARD_COLORS[index % CARD_COLORS.length]}`}>
       {image ? (
-        <img src={image} alt="" className="h-12 w-20 shrink-0 rounded-lg object-cover object-left" />
+        <img src={backendUrl(image)} alt="" className="h-12 w-20 shrink-0 rounded-lg object-cover object-left" />
       ) : (
         <span className="grid h-12 w-12 shrink-0 place-items-center rounded-lg bg-white/70"><PlayCircle className="h-6 w-6" aria-hidden /></span>
       )}

@@ -9,6 +9,7 @@ describe('friendly status messages', () => {
     expect(friendlyStatus('off', 'open', null, false, false)).toBe('camera_off')
     expect(friendlyStatus('starting', 'open', null, false, false)).toBe('starting')
     expect(friendlyStatus('error', 'open', null, false, false)).toBe('camera_unavailable')
+    expect(friendlyStatus('ready', 'connecting', null, false, false)).toBe('connecting')
     expect(friendlyStatus('ready', 'closed', null, false, false)).toBe('disconnected')
     expect(friendlyStatus('ready', 'open', r({ hands_detected: 0 }), false, false)).toBe('looking')
     expect(friendlyStatus('ready', 'open', r({}), true, false)).toBe('recognized')

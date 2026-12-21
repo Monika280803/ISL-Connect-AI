@@ -3,7 +3,7 @@ import { ArrowRight, Download, FileText, LineChart as LineIcon } from 'lucide-re
 import {
   Bar, BarChart, CartesianGrid, Legend, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis,
 } from 'recharts'
-import { api } from '../services/api'
+import { api, backendUrl } from '../services/api'
 
 // validated categorical palette (indigo, emerald, orange) - see README "Charts"
 const C1 = '#4338CA', C2 = '#047857', C3 = '#C2410C'
@@ -32,7 +32,7 @@ function Card({ title, children, className = '' }: { title: string; children: Re
 
 const PIPELINE: [string, string][] = [
   ['Webcam input', 'The browser camera shows live video on your screen.'],
-  ['Frame capture', 'About 12 pictures per second are sent to the local Python server.'],
+  ['Frame capture', 'After consent, about 12 pictures per second are sent to the configured cloud or local Python backend (over TLS in production).'],
   ['MediaPipe landmarks', 'Google MediaPipe finds 21 points on each hand and 33 body points.'],
   ['Feature normalisation', 'Points are measured from the shoulders and scaled by shoulder width, so size and position do not matter.'],
   ['Temporal sequence', 'The last few seconds become 30 evenly-timed frames × 225 numbers.'],
@@ -273,7 +273,7 @@ export default function ProjectDetails() {
       <Card title="Download evaluation reports">
         <div className="flex flex-wrap gap-2">
           {REPORT_FILES.map((f) => (
-            <a key={f} href={`/api/reports/${f}`} className="btn-soft py-1.5 text-sm" download>
+            <a key={f} href={backendUrl(`/api/reports/${f}`)} className="btn-soft py-1.5 text-sm" download>
               {f.endsWith('.png') ? <Download className="h-4 w-4" aria-hidden /> : <FileText className="h-4 w-4" aria-hidden />}{f}
             </a>
           ))}
