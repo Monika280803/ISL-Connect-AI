@@ -22,6 +22,7 @@ import logging
 import struct
 import uuid
 
+import anyio
 from fastapi import APIRouter, WebSocket, WebSocketDisconnect
 
 from .. import config, state
@@ -161,8 +162,9 @@ async def recognition_ws(ws: WebSocket):
             elif exc:
                 log.exception("session %s failed", sid, exc_info=exc)
     finally:
-        for t in tasks:
-            t.cancel()
-        await asyncio.gather(*tasks, return_exceptions=True)
-        await asyncio.to_thread(state.sessions.remove, sid)
-        log.info("session %s closed", sid)
+        with anyio.CancelScope(shield=True):
+            for t in tasks:
+                t.cancel()
+            await asyncio.gather(*tasks, return_exceptions=True)
+            await asyncio.to_thread(state.sessions.remove, sid)
+            log.info("session %s closed", sid)
